@@ -187,7 +187,9 @@ export function seedDemo(db) {
     phone: '(512) 555-0142',
     plan: 'growth',
     subscriptionMonthly: 199,
-    automationEnabled: true,
+    // Demo starts with automation paused so the recovery queue is visible and
+    // the owner can review each message before anything goes out.
+    automationEnabled: false,
     demo: true,
     quietHours: { start: 8, end: 20 },
     rules: { firstResponseHours: 24, quoteFollowUpDays: 3, dormantDays: 270, replySilenceDays: 5, maxTouches: 3 },
