@@ -13,6 +13,7 @@ const EMPTY = {
   jobs: [],
   events: [],
   sessions: {},
+  meta: {},
 };
 
 let db = null;
